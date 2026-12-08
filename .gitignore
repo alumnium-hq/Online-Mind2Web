@@ -1,0 +1,15 @@
+campaigns/
+runs/
+data/
+.python-version
+.alumnium/
+.pytest_cache/
+.ts
+.venv/
+**/__pycache__/**
+report/
+node_modules/
+leaderboard/submission/
+leaderboard/submission.zip
+leaderboard/*_auto_eval_results.json
+.wrangler/

@@ -1,0 +1,8 @@
+{
+  "name": "online-mind2web-results",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "report"
+  },
+  "routes": [{ "pattern": "online-mind2web.alumnium.ai", "custom_domain": true }]
+}

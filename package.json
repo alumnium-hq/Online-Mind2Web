@@ -1,0 +1,12 @@
+{
+  "name": "online-mind2web-harness",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "types": "tsc --project tsconfig.json"
+  },
+  "dependencies": {
+    "cloakbrowser": "0.5.12",
+    "playwright-core": "1.62.1"
+  }
+}

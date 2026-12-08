@@ -1,0 +1,13 @@
+{
+  "extends": "../../packages/typescript/tsconfig.json",
+  "include": ["mcp/**/*.ts"],
+  "compilerOptions": {
+    "rootDir": "../..",
+    "noEmit": true,
+    "emitDeclarationOnly": false,
+    "composite": false,
+    "incremental": false,
+    "types": ["bun"],
+    "typeRoots": ["../../packages/typescript/node_modules/@types"]
+  }
+}
